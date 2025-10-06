@@ -17,8 +17,7 @@ This workshop covers the essential Git commands and workflows:
 5. **Resolving Conflicts** - Handle merge conflicts
 6. **Viewing History** - Understand your project's evolution
 7. **Undoing Changes** - Fix mistakes
-
-**Estimated Time:** 60 minutes
+8. **Collaboration with Pull Requests** - Fork, push, and create pull requests
 
 ---
 
@@ -312,6 +311,93 @@ Learn how to fix mistakes safely.
 
 ---
 
+## Task 9: Forking and Pull Requests (15 minutes)
+
+**Note:** This task requires a GitHub/GitLab account and the repository to be hosted remotely.
+
+Learn how to contribute to projects using the fork and pull request workflow.
+
+### Instructions:
+
+#### Part A: Fork the Repository
+1. **On GitHub/GitLab:** Navigate to the workshop repository
+2. Click the "Fork" button to create your own copy
+3. Clone YOUR fork to your local machine:
+   ```bash
+   git clone <your-fork-url>
+   cd intro-to-git
+   ```
+
+4. Add the original repository as "upstream":
+   ```bash
+   git remote add upstream <original-repo-url>
+   git remote -v
+   ```
+
+#### Part B: Make Your Contribution
+1. Create a new branch for your contribution:
+   ```bash
+   git checkout -b add-my-completion
+   ```
+
+2. Open `tasks/task9-pull-requests.txt` and add your information:
+   - Your name
+   - Date completed
+   - One thing you learned
+
+3. Commit your changes:
+   ```bash
+   git add tasks/task9-pull-requests.txt
+   git commit -m "Add completion info for [Your Name]"
+   ```
+
+#### Part C: Push to Your Fork
+1. Push your branch to YOUR fork:
+   ```bash
+   git push origin add-my-completion
+   ```
+
+2. If this is your first push, you may need to set upstream:
+   ```bash
+   git push -u origin add-my-completion
+   ```
+
+#### Part D: Create a Pull Request
+1. Go to your fork on GitHub/GitLab
+2. You should see a prompt to "Create Pull Request" - click it
+3. Fill out the PR template:
+   - **Title:** "Add completion info for [Your Name]"
+   - **Description:** Briefly describe what you added
+4. Click "Create Pull Request"
+5. Wait for the instructor to review and merge!
+
+#### Part E: Keep Your Fork Updated (Optional)
+After your PR is merged, update your fork:
+```bash
+git checkout main
+git fetch upstream
+git merge upstream/main
+git push origin main
+```
+
+### Understanding Pull Requests
+**Why use PRs?**
+- Code review before merging
+- Discussion and feedback
+- Quality control
+- Documentation of changes
+
+**Best Practices:**
+- Create descriptive branch names
+- Write clear commit messages
+- Keep PRs focused and small
+- Respond to review feedback
+- Test before submitting
+
+✅ **Checkpoint:** You should see your pull request in the original repository's PR list!
+
+---
+
 ## 🎉 Congratulations!
 
 You've completed the Git basics workshop! You now know how to:
@@ -322,6 +408,7 @@ You've completed the Git basics workshop! You now know how to:
 - ✅ Resolve merge conflicts
 - ✅ View project history
 - ✅ Undo changes
+- ✅ Fork repositories and create pull requests
 
 ## Next Steps
 
@@ -353,6 +440,15 @@ git branch <name>          # Create branch
 git checkout <branch>      # Switch branch
 git checkout -b <branch>   # Create and switch
 git merge <branch>         # Merge branch
+
+# Remote Repositories
+git clone <url>            # Clone a repository
+git remote add <name> <url> # Add remote
+git remote -v              # List remotes
+git fetch <remote>         # Fetch changes
+git pull                   # Fetch and merge
+git push <remote> <branch> # Push changes
+git push -u origin <branch> # Push and set upstream
 
 # Undoing
 git restore <file>         # Discard changes

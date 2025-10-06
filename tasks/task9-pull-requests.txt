@@ -1,0 +1,34 @@
+# Task 9: Fork and Pull Request Practice
+
+Welcome! This file is for practicing the fork and pull request workflow.
+
+## Instructions:
+After forking this repository and creating your feature branch, add your completion info below.
+
+---
+
+## Workshop Completions:
+
+### Format:
+```
+**Name:** [Your Name]
+**Date Completed:** [Date]
+**One Thing I Learned:** [Brief statement]
+---
+```
+
+### Example:
+```
+**Name:** Alex Johnson
+**Date Completed:** October 6, 2025
+**One Thing I Learned:** Merge conflicts aren't scary once you understand the markers!
+---
+```
+
+---
+
+## Add Your Entry Below:
+
+<!-- Students: Add your completion entry here and create a pull request! -->
+
+

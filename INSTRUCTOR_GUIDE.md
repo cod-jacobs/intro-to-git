@@ -1,7 +1,7 @@
 # Instructor Guide - Git Workshop
 
 ## Overview
-This workshop teaches Git fundamentals through hands-on exercises. Estimated time: 60 minutes.
+This workshop teaches Git fundamentals through hands-on exercises.
 
 ## Preparation (Before Class)
 
@@ -13,13 +13,22 @@ This workshop teaches Git fundamentals through hands-on exercises. Estimated tim
    git commit -m "Initial commit - Set up Git workshop materials"
    ```
 
-2. **Optional: Push to GitHub/GitLab:**
+2. **Required for Task 9 - Host on GitHub:**
    ```bash
+   # Create a new PUBLIC repository on GitHub first, then:
    git remote add origin <your-repo-url>
+   git branch -M main
    git push -u origin main
    ```
+   
+   **Important for Task 9:**
+   - Repository MUST be public so students can fork it
+   - Enable "Allow edits from maintainers" to help students
+   - Prepare to review and merge student PRs during/after class
 
 3. **Test the exercises yourself** to ensure smooth delivery
+
+4. **For Task 9:** Consider creating a protected branch rule for main (optional)
 
 ## Workshop Structure (60 minutes)
 
@@ -99,6 +108,25 @@ This workshop teaches Git fundamentals through hands-on exercises. Estimated tim
   - Fear of losing work
 - **Tip:** Emphasize that uncommitted changes can be lost
 
+### Task 9: Forking and Pull Requests (15 minutes) - OPTIONAL
+- **Prerequisites:** Repository must be on GitHub/GitLab
+- **Live Demo:** Fork, clone, branch, push, create PR
+- **Key Concepts:**
+  - Fork vs clone
+  - Origin vs upstream
+  - Pull request workflow
+  - Code review process
+- **Common Issues:**
+  - Students confused about which remote to push to
+  - Forgetting to create a branch before making changes
+  - Push rejected due to outdated fork
+- **Setup Required:**
+  - Repository must be public on GitHub/GitLab
+  - Students need accounts
+  - You need to review and merge PRs
+- **Tip:** This is great for collaborative practice
+- **Alternative:** If time is limited, make this a take-home exercise
+
 ### Wrap-up (5 minutes)
 - Review key commands
 - Q&A
@@ -137,6 +165,12 @@ A: Git is very forgiving. Most operations are reversible. That's the beauty of v
 
 **Q: How is Git different from GitHub?**
 A: Git is the version control system. GitHub is a hosting service for Git repositories (with extra features).
+
+**Q: What's the difference between fork and clone?**
+A: Forking creates a copy on GitHub under your account. Cloning downloads a repository to your local machine.
+
+**Q: Why do I need to create a branch for a pull request?**
+A: Branches keep your work organized and make it easy to update or abandon changes without affecting your main branch.
 
 ## Troubleshooting
 
