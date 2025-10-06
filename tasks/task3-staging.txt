@@ -1,0 +1,14 @@
+# Task 3: Understanding the Staging Area
+
+This file is for practicing selective staging.
+
+## Instructions:
+Add three different facts about yourself below (one per line).
+Then practice staging and committing them separately.
+
+---
+
+## Facts About Me:
+(Add your facts here, one per line)
+
+

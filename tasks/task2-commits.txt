@@ -1,0 +1,16 @@
+# Task 2: Making Your First Commit
+
+This file is for practicing basic Git commits.
+
+## Instructions:
+Add the following information below:
+- Your name
+- Your favorite programming language
+- Why you're learning Git
+
+---
+
+## Your Information:
+(Add your information here)
+
+

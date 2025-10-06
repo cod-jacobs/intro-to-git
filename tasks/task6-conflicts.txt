@@ -1,0 +1,13 @@
+# Task 6: Handling Merge Conflicts
+
+This file is for practicing conflict resolution.
+
+## Instructions:
+You'll create conflicting changes in two branches and learn to resolve them.
+
+---
+
+## Information:
+This is the original content that will be changed in two different branches.
+
+

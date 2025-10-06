@@ -1,0 +1,10 @@
+# Ignore common files
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Ignore student-specific notes (optional)
+notes/

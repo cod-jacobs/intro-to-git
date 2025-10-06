@@ -1,0 +1,13 @@
+# Task 8: Undoing Changes
+
+This file is for practicing various undo operations.
+
+## Instructions:
+You'll practice undoing changes at different stages of the Git workflow.
+
+---
+
+## Content:
+This is the stable content. You'll make changes and practice undoing them.
+
+
