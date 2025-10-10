@@ -31,4 +31,6 @@ After forking this repository and creating your feature branch, add your complet
 
 <!-- Students: Add your completion entry here and create a pull request! -->
 
-
+**Name:** Meow841
+**Date Completed:** October 10, 2025
+**One Thing I Learned:** Using git isn't that hard and it's really useful
