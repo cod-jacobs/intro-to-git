@@ -10,5 +10,6 @@ Then practice staging and committing them separately.
 
 ## Facts About Me:
 I work at COD
+I program in python!
 
 
