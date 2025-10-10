@@ -8,6 +8,6 @@ Create a feature branch, add your bio here, then commit the changes.
 ---
 
 ## My Bio:
-(Add your bio here on the feature branch)
+This is a short bio!
 
 
